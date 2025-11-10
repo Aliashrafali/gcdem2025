@@ -1,0 +1,33 @@
+.bg-img {
+    background-image: url(/images/Contact-us.png);
+    width: 100%;
+    min-height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: right center;
+    @media screen and (max-width: 768px) {
+        height: auto;
+    }
+}
+
+.col-blue {
+    color: #122a4c;
+    font-size: 40px;
+    font-weight: bold;
+}
+input:focus {
+    outline: none !important;
+    border: none !important;
+}
+
+.txt-blue {
+    color: #0086c0;
+}
+
+.btn-blue {
+    background-color: #0086c0;
+    color: #fff;
+    padding: 10px 20px;
+    width: fit-content;
+    cursor: pointer;
+}

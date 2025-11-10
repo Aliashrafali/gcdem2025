@@ -1,0 +1,35 @@
+.bg-img5 {
+    background-image: url(/images/bg_mbbs.png);
+    height: 300px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    color: #0f213b;
+}
+
+
+@media (max-width: 768px) {
+    .gap-14 {
+       gap: 20px;
+    }
+    .py-12{
+        padding-top: 20px !important;
+        padding-bottom: 20px !important;
+    }
+    .pb-12{
+        padding-bottom: 20px !important;
+    }
+  }
+.menu-mbbs {
+    &:nth-child(odd){@apply bg-slate-200;}
+    &.active, &:hover {
+        // background-color: #0f213b;
+        @apply bg-blue-600;
+        color: white;
+    }
+    padding: 10px 10px;
+    font-weight: 600;
+    border-bottom: 1px solid #fff;
+    cursor: pointer;
+    transition: all 0.3s;
+}

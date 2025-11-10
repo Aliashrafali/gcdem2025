@@ -1,0 +1,30 @@
+#hs-navbar-header-floating{
+    @media screen and (max-width: 768px){
+        display: block;
+        position: fixed;
+        top: 115px;
+        left: 0;
+        bottom: 0;
+        width: 100%;
+        z-index: 20;
+        background-color: #fff;
+        padding: 10px 0;
+        transform: translateX(100%);
+        &.show{
+            transform: translateX(0);
+        }
+
+    }
+
+
+    
+}
+
+
+
+@media (max-width: 768px) {
+    .px-10 {
+       padding: 8px;
+    }
+  
+  }

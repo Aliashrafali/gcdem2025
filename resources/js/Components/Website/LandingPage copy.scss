@@ -1,0 +1,33 @@
+.home{
+    background-image: url('/images/landing-page2.png');
+    min-height: calc(100vh - 100px);
+    background-size: cover;
+    // padding-top: 100px;
+    position: relative;
+    // margin-top: -100px;
+}
+
+.hometext {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 624px;
+    padding: 20px; 
+    height: 100%;
+}
+.text-gradient {
+    font-size: 3.75rem; /* Equivalent to text-6xl in Tailwind */
+    background: linear-gradient(92deg, #122A4C 0.54%, #C54B94 99.43%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+    font-weight: bold;
+    letter-spacing: 8px;
+    line-height: 1.1;
+    text-align: justify;
+}
+
+.home-inner{
+    min-height: calc(100vh - 100px);
+}

@@ -1,0 +1,60 @@
+.scroller-container {
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+    background-color: #0F213B;
+}
+
+.scroller {
+    display: flex;
+    white-space: nowrap;
+    font-size: 1.5rem;
+    padding: 10px;
+    color: #fff;
+    justify-content: flex-end; /* Align content to the end initially */
+}
+
+.scroller-item {
+    margin: 0 20px; 
+    display: flex;
+    align-items: center; /* Align image and text horizontally */
+}
+
+.scroller-image {
+    width: 20px; /* Adjust the image size as needed */
+    height: 20px;
+    margin-right: 10px; /* Space between image and text */
+}
+
+.left-scroll {
+    animation: scroll-left 100s linear infinite;
+}
+
+.right-scroll {
+    animation: scroll-right 100s linear infinite;
+}
+
+/* Define scrolling animations */
+@keyframes scroll-left {
+    0% {
+        transform: translateX(100%);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+@keyframes scroll-right {
+    0% {
+        transform: translateX(-100%);
+    }
+    100% {
+        transform: translateX(100%);
+    }
+}
+
+/* Pause the animation on hover */
+.paused {
+    animation-play-state: paused !important;
+    cursor: pointer;
+}

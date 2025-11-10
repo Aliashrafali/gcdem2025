@@ -1,0 +1,19 @@
+.bg-blue3{
+    background-image: url(/images/blue-circle-bg.png);
+    padding: 20px;
+    width: 100%;
+    height: fit-content;
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+}
+.Heading{
+    color: #0F213B;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    .mob-siz {
+      font-size: 22px;
+    }
+  }

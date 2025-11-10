@@ -1,0 +1,16 @@
+/* Change flip card background */
+.tick-flip-panel {
+    background: linear-gradient(to right, #0E3AFE, #1741FE) !important;
+    color: white !important;
+    border-radius: 8px;
+   
+}
+
+/* Remove Watermark */
+.tick-credits {
+    display: none !important;
+}
+.tick {
+    font-family: monospace; 
+    font-size: 2rem; // Adjust as needed
+}

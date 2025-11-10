@@ -1,0 +1,56 @@
+
+.marque-container {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  width: 100%;
+  background-color: black;
+}
+
+.marque-row {
+  display: flex;
+  white-space: nowrap;
+  margin: 10px 0;
+}
+
+.marquee-right {
+  animation: scrollRight 100s linear infinite;
+}
+
+.marquee-left {
+  animation: scrollLeft 100s linear infinite;
+}
+
+.marque-link {
+  margin-right: 20px;
+  text-decoration: none;
+  color: white;
+  transition: color 0.3s;
+}
+
+.marque-link:hover {
+  color: yellow;
+}
+
+.marquee-right:hover,
+.marquee-left:hover {
+  animation-play-state: paused;
+}
+
+@keyframes scrollRight {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+@keyframes scrollLeft {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(100%);
+  }
+}

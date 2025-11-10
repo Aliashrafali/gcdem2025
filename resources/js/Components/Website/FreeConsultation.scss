@@ -1,0 +1,44 @@
+.phone {
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    padding: 13px 35px 13px 13px;
+    border-radius: 40px;
+    gap: 20px;
+    width: fit-content;
+    margin-top: 35px;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+    bottom: 20px;
+    right: 20px;
+
+    .blue {
+        color: #12a8f9;
+        font-size: 26px;
+        font-weight: bold;
+        padding-bottom: 0 !important;
+    }
+
+    .grey_txt {
+        color: #9c9c9c;
+    }
+    z-index: 10;
+}
+
+.fixed-bottom-right {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+  
+}
+
+
+
+@media (max-width: 768px) {
+    h4 {
+        font-size: 1.4rem; /* Equivalent to text-lg */
+    }
+
+    p {
+        font-size: 0.875rem; /* Equivalent to text-xs */
+    }
+}

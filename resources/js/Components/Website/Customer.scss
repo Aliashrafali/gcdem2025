@@ -1,0 +1,63 @@
+
+.react-multi-carousel-list{
+    overflow: visible !important;
+}
+.react-multiple-carousel__arrow--right{
+    z-index: 2 !important;
+    bottom: -50px;
+    right: 40px !important;
+    background: rgba(255, 113, 0, 0.5) !important;
+    &:hover{
+        background: rgba(255, 113, 0, 1) !important;
+    }
+}
+.react-multiple-carousel__arrow--left
+{
+    z-index: 2 !important;
+    bottom: -50px;
+    right: 100px;
+    left: auto !important;
+    background: rgba(255, 113, 0, 0.5) !important;
+    &:hover{
+        background: rgba(255, 113, 0, 1) !important;
+    }
+}
+.testimonial {
+    padding: 20px;
+    border-radius: 8px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex: 1; /* Allows dynamic resizing */
+}
+
+.white-bg2 {
+    background-color: #CBD7EA;
+    color: #333;
+}
+
+.blue-bg {
+    background-color: #0F213B;
+    color: #fff;
+}
+
+
+.prev:hover .prev-icon {
+    content: url('images/hover-left.svg'); 
+  }
+
+// .carousel-container {
+//     // overflow: hidden; // Hide the overflow
+//     // position: relative;
+//   }
+
+  .next:hover .next-icon {
+    content: url('/images/hover-right.svg');
+  }
+
+.name_link{
+    font-size: 25px;
+    font-weight: bold;
+    cursor: pointer !important;
+}

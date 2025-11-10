@@ -1,0 +1,67 @@
+.bg_blue {
+    background-image: url(/images/bg_blue.png);
+    height: 362px;
+    background-repeat: no-repeat;
+    margin: 0 auto;
+    margin-top: 185px;
+    background-position: center;
+    position: relative;
+    color: #fff;
+    width:100%;
+    max-width: 1181px;
+    @media screen and (max-width: 768px) {
+        background-repeat: repeat;
+        height: 100%;
+        margin-top: 0;
+    }
+}
+
+.m-bot {
+    position: absolute;
+    top: -175px;
+    // left: 235px;
+    @media screen and (max-width: 1448px) {
+        // top: -100px;
+        // left: 0px;
+        
+    }
+}
+
+.inner-text {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-left: 304px;
+    padding: 30px;
+    @media screen and (max-width: 768px) {
+        margin-left: 0;
+        
+    }
+}
+.black-button {
+    background-color: #000000;
+    padding: 15px 30px 15px 30px;
+    border-radius: 10px;
+}
+
+.ma-top{
+    margin-top: -70px;
+    padding-top: 100px;
+}
+
+@media (max-width: 768px) {
+    .ma-top {
+      margin-top: 0px;
+    }
+  }
+
+  ul{
+    li{
+        margin-top: 0px !important;
+    }
+  }
+
+  .border{
+    border: 1px solid #ffffff1f;
+    border-radius: 10px;
+  }
